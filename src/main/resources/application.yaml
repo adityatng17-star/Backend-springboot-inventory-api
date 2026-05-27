@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: simple-backend
+  jpa:
+    defer-datasource-initialization: true # Memastikan tabel dibuat dulu baru SQL dieksekusi
+    hibernate:
+      ddl-auto: create-drop # Membuat ulang database kosong saat start, lalu jalankan import.sql
+
+server:
+  port: 8089
